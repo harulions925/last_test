@@ -1,5 +1,5 @@
 Rails.application.routes.draw do
-  get "rooms/index"
+  resources :rooms
   get "users/show"
   root "top#index"
   devise_for :users, contollers: {registrations: "users/registrations"}
