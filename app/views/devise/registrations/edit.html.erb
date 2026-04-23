@@ -1,4 +1,4 @@
-<h2>アカウント編集</h2>
+<h2>アカウント情報の編集</h2>
 
 <%= form_for(resource, as: resource_name, url: registration_path(resource_name), html: { method: :put }) do |f| %>
   <%= render "devise/shared/error_messages", resource: resource %>
@@ -13,7 +13,7 @@
   <% end %>
 
   <div class="field">
-    <p><%= f.label :password %> <i>(leave blank if you don't want to change it)</i></p>
+    <p><%= f.label :password %>(変更したくない場合は空欄のままにしてください)</p>
     <p><%= f.password_field :password, autocomplete: "new-password" %></p>
     <% if @minimum_password_length %>
       <p><em><%= @minimum_password_length %> characters minimum</em></p>
@@ -26,7 +26,7 @@
   </div>
 
   <div class="field">
-    <p><%= f.label :current_password %> <i>(we need your current password to confirm your changes)</i></p>
+    <p><%= f.label :current_password %>(認証するために元々のパスワードを入力してください)</p>
     <p><%= f.password_field :current_password, autocomplete: "current-password" %></p>
   </div>
 

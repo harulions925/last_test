@@ -1,0 +1,18 @@
+<h3>予約が完了しました</h3>
+
+<%= link_to room_path(@reservation.room_id) do %>
+    <ul>
+      <li>
+        <p>予約した部屋<%= @reservation.room.name %></p>
+      </li>
+      <li>
+        <p>チェックイン日<%= @reservation.start_day %></p>
+      </li>
+      <li>
+        <p>チェックアウト日<%= @reservation.end_day %></p>
+      </li>
+      <li>
+        <p>合計金額<%= @price %>円</p>
+      </li>
+    </ul>
+<% end %>

@@ -3,22 +3,22 @@
 <%= form_with model: @room do |f| %>
     <table>
       <tr>
-        <th><%= f.label :name ,"ルーム名" %></th>
+        <th><%= f.label :name, "ルーム名" %></th>
         <td><%= f.text_field :name %></td>
       </tr>
 
       <tr>
-        <th><%= f.label :introduction ,"ルーム紹介文" %></th>
+        <th><%= f.label :introduction, "ルーム紹介文" %></th>
         <td><%= f.text_area :introduction %></td>
       </tr>
 
       <tr>
-        <th><%= f.label :price ,"料金" %></th>
+        <th><%= f.label :price, "料金" %></th>
         <td><%= f.number_field :price %></td>
       </tr>
 
       <tr>
-        <th><%= f.label :address ,"料金" %></th>
+        <th><%= f.label :address, "料金" %></th>
         <td><%= f.number_field :address %></td>
       </tr>
     </table>

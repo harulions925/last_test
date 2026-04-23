@@ -1,1 +1,21 @@
-<h2>show.html.erb</h2>
+<h3>施設詳細</h3>
+
+<table>
+  <tr>
+    <th>施設名</th>
+    <td><%= @room.name %></td>
+  </tr>
+  <tr>
+    <th>施設詳細</th>
+    <td><%= @room.introduction %></td>
+  </tr>
+  <tr>
+    <th>料金</th>
+    <td><%= @room.price %></td>
+  </tr>
+</table>
+<div>
+  <ul>
+    <%= link_to "戻る", :back %>
+  </ul>
+</div>
