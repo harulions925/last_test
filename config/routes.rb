@@ -5,7 +5,7 @@ Rails.application.routes.draw do
   root to: "tops#index"
   devise_for :users, contollers: {registrations: "users/registrations"}
   get "users/profile" => "users#show"
-  resources :users
+  resources :users, only: :show
   resources :reservations
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 

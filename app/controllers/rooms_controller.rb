@@ -8,7 +8,8 @@ class RoomsController < ApplicationController
   end
 
   def create
-    @room = Room.new(params.require(:user).permit(:name, :introduction, :price, :address))
+    @room = Room.new(room_params)
+    @room.user_id = current_user.id
     if @room.save
       flash[:notice] = "ルーム登録完了しました"
       redirect_to :rooms
@@ -21,5 +22,10 @@ class RoomsController < ApplicationController
   end
 
   def destroy
+  end
+
+  private
+  def room_params
+    params.require(:room).permit(:name, :introduction, :price, :address)
   end
 end

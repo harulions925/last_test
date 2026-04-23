@@ -9,4 +9,7 @@ class ApplicationController < ActionController::Base
     devise_parameter_sanitizer.permit(:account_update, keys: [:name, :profile])
   end
 
+  private
+  devise_parameter_sanitizer.permit(:account_update, keys: [:name])
+
 end

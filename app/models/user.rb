@@ -7,4 +7,6 @@ class User < ApplicationRecord
   has_one_attached :avatar
   has_many :rooms
   has_many :reservations
+
+  validates :password, presence: true, on: :create
 end
