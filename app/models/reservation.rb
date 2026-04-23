@@ -1,6 +1,6 @@
 class Reservation < ApplicationRecord
-    belong_to :user
-    belong_to :room
+    belongs_to :user
+    belongs_to :room
     validates :start_day, presence: true
     validates :end_day, presence: true
     validates :people, presence: true
