@@ -1,22 +1,26 @@
-<h3>マイページ</h3>
+<div class="form-container">
+  <h2>アカウントページ</h2>
 
-<% if user_signed_in? %>
-  <% if @user.id == current_user.id %>
-    <table>
-      <tbody>
-        <tr>
-          <td>名前</td>
-          <td><%= @user.name %></td>
-        </tr>
-        <tr>
-          <td>メールアドレス</td>
-          <td><%= @user.email %></td>
-        </tr>
-        <tr>
-          <td>パスワード</td>
-          <td>********</td>
-        </tr>
-      </tbody>
-    </table>
+  <% if user_signed_in? %>
+    <% if @user.id == current_user.id %>
+      <div class="detail-item">
+        <p>名前</p>
+        <p><%= @user.name %></p>
+      </div>
+
+      <div class="detail-item">
+        <p>メールアドレス</p>
+        <p><%= @user.email %></p>
+      </div>
+
+      <div class="detail-item">
+        <p>パスワード</p>
+        <p>********</p>
+      </div>
+
+      <div class="actions">
+        <%= link_to "トップページへ", root_path %>
+      </div>
+    <% end %>
   <% end %>
-<% end %>
+</div>

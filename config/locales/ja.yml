@@ -1,0 +1,19 @@
+ja:
+  activerecord:
+    attributes:
+      room:
+        name: "施設名"
+        introduction: "施設詳細"
+        price: "料金"
+        address: "住所"
+
+      reservation:
+        start_day: "チェックイン日"
+        end_day: "チェックアウト日"
+        people: "人数"
+
+      user:
+        name: "名前"
+        email: "メールアドレス"
+        password: "パスワード"
+        
